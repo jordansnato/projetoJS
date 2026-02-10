@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    box-sizing: border-box;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+h1{
+    margin-bottom: 20px;
+    color: #ffff;
+}
+
+.escopo{
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 90px 20px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.inputs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 300px
+}
+
+.inputs input{
+    width: 250px;
+    height: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    padding: 5px;
+
+    background:transparent;
+    color: #ffff !important; 
+
+    border: 1px solid #4da3ff;
+    outline: none;
+
+    box-shadow: inset 0 0 0 1000px rgba(255,255,255,0.1);
+}
+
+.inputs input:focus,
+.inputs input:active,
+.inputs input:focus-visible{
+    background-color: rgba(255,255,255,0.1)!important;
+    color: white !important;
+    border: 1px solid #4da3ff;
+    outline: none;
+}
+
+input::placeholder{
+    color:#cfd8dc ;
+    font-size: larger;
+    font-weight: 600;
+}
+
+.cad{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.txt{
+    margin-bottom: 20px;
+    font-size: large;
+}
+
+.msg{
+    font-size: larger;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.link{
+    font-size: larger;
+    color: #ffff;
+    font-size: larger;
+    font-weight: 500;
+}
+
+label{
+    color: #ffff;
+    font-size: larger;
+    font-weight: 600;
+}
+
+.btnEntrar{
+    width: 350px;
+    height: 40px;
+    font-size: larger;
+    font-weight: 700;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.08);
+    color: #ffff;
+}
+
+.btnEntrar:hover{
+    cursor: pointer;
+    color: #ffff;
+    background:  rgba(36, 72, 54, 0.08); 
+}
